@@ -32,6 +32,9 @@ A summary of vulnerability classes identified during a security assessment of a 
 ![Screenshot 3](rv3.png)
 *Caption: describe the step shown.*
 
+![Screenshot 4](rv4.png)
+*Caption: describe the step shown.*
+
 ## Notes
 
 - Specific domains, file paths, and passwords are intentionally omitted from this summary.
